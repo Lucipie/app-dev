@@ -46,10 +46,3 @@ It combines supernatural mysteries with friendship, nostalgia, and suspense.
 
 ---
 
-✅ **What’s improved:**
-- Consistent use of Markdown formatting (`---` lines, headers, tables, checklists)  
-- Added emojis and neat section spacing  
-- Your original content is unchanged — just polished and formatted cleanly  
-
-You can now **copy this into your `README.md` file** → commit → and make your **pull request**.  
-It’ll look perfect on GitHub!
